@@ -21,7 +21,7 @@ export function HeroSlideshow({ lang, onNavigate }: HeroSlideshowProps) {
   return (
     <section className="w-full relative overflow-hidden">
       {/* Main Food Photography Frame */}
-      <div className="relative h-[590px] md:h-[640px] w-full bg-surface-dark">
+      <div className="relative h-[540px] md:h-[580px] w-full bg-surface-dark">
         {slides.map((slide, idx) => (
           <img
             key={slide.image + idx}
@@ -49,7 +49,7 @@ export function HeroSlideshow({ lang, onNavigate }: HeroSlideshowProps) {
               <span className="block text-white">{current.line1}</span>
               <span className="block text-white">{current.line2}</span>
               <span className="block text-brand-yellow">{current.line3}</span>
-              <span className="block text-brand-yellow">{current.line4}</span>
+              {current.line4 && <span className="block text-brand-yellow">{current.line4}</span>}
             </h1>
 
             <p className="mt-4 text-white/90 text-[14px] md:text-[15px] leading-[1.8] max-w-xl">
